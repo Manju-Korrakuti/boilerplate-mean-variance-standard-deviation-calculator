@@ -5,7 +5,7 @@ def calculate(list):
         raise ValueError("List must contain nine numbers.")
 
     matrix = np.array(list).reshape(3, 3)
-
+    
     calculations = {
         'mean': [
             matrix.mean(axis=0).tolist(),
